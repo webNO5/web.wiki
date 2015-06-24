@@ -1,3 +1,6 @@
+服务器启动
+![](https://github.com/webNO5/web/blob/master/img/QQ%E6%88%AA%E5%9B%BE20150624234306.png)
+界面
 ![](https://github.com/webNO5/web/blob/master/img/%E6%8D%95%E8%8E%B7.PNG)
 ![](https://github.com/webNO5/web/blob/master/img/%E6%8D%95%E8%8E%B71.PNG)
 ![](https://github.com/webNO5/web/blob/master/img/%E6%8D%95%E8%8E%B72.PNG)
