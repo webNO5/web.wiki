@@ -26,6 +26,9 @@
 ![](https://github.com/webNO5/web/blob/master/img/QQ截图20150708231117.png)
 ![](https://github.com/webNO5/web/blob/master/img/QQ截图20150708231136.png)
 
+管理员界面
+
+![](https://github.com/webNO5/web/blob/master/img/QQ截图20150708231542.png)
 
 服务器启动
 ![](https://github.com/webNO5/web/blob/master/img/QQ%E6%88%AA%E5%9B%BE20150624234306.png)
