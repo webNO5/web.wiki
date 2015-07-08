@@ -5,6 +5,9 @@
 注册
 
 ![](https://github.com/webNO5/web/blob/master/img/QQ截图20150708224854.png)
+发帖
+
+![](https://github.com/webNO5/web/blob/master/img/QQ截图20150708230921.png)
 
 
 
